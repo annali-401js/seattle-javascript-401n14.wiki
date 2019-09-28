@@ -60,3 +60,13 @@ Practice
 - Really successful people say no to most things, because most things won’t get them to where they truly want to be.
 - Value your time at what it deserves to be 
 - You probably need to say “no” more.
+
+## Additional Resources:
+### Eloquent JS
+- https://eloquentjavascript.net/Eloquent_JavaScript.pdf
+
+### ES6 Features:
+- http://es6-features.org/#ClassInheritance
+
+### YDKJS
+- https://github.com/getify/You-Dont-Know-JS
