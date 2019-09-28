@@ -2,38 +2,39 @@
 
 ## Steps to follow when solving a problem
 1. Read the problem completely twice.
-- Make sure you completely understand the problem
-- Can you explain the problem to someone else?
+   - Make sure you completely understand the problem
+   - Can you explain the problem to someone else?
 2. Solve the problem manually with 3 sets of sample data.
-- When you are solving the problem manually, recognize what your brain is going to solve the problem
-- Write out everything that is going on in your head
+   - When you are solving the problem manually, recognize what your brain is going to solve the problem
+   - Write out everything that is going on in your head
 3. Optimize the manual steps.
-- Figure out if there is another way you can solve the problem easier, or if there are some steps you can cut our or simplify
+   - Figure out if there is another way you can solve the problem easier, or if there are some steps you can cut our or simplify
 4. Write the manual steps as comments or pseudo-code.
-- Capture all the steps we created and now either put them into our editor as comments or write them as pseudo-code that we can translate to real code
+   - Capture all the steps we created and now either put them into our editor as comments or write them as pseudo-code that we can translate to real code
 5. Replace the comments or pseudo-code with real code.
-- Take each comment and convert it into a real line of code.
+   - Take each comment and convert it into a real line of code.
 6. Optimize the real code.
-- Take a look at your code and figure out if you can cut out a few lines or do something simpler.
-- Make sure all your variables are named with meaningful names
+   - Take a look at your code and figure out if you can cut out a few lines or do something simpler.
+   - Make sure all your variables are named with meaningful names
 
 ## How to think like a programmer 
 1. Understand
-- Know what is being asked
-- Write down the problem, make a diagram, tell someone about it
+   - Know what is being asked
+   - Write down the problem, make a diagram, tell someone about it
 2. Plan
-- Plan your solution
-- Give your brain time to analyze the problem and process the information
+   - Plan your solution
+   - Give your brain time to analyze the problem and process the information
 3. Divide
-- Break the problem up
-- Solve each sub-problem one by one. Start with the simplest.
-- Once you've solved every sub-problem, connect the dots
+   - Break the problem up
+   - Solve each sub-problem one by one. Start with the simplest.
+   - Once you've solved every sub-problem, connect the dots
 4. Stuck?
-- Debug: Go step by step through your solution trying to find where you went wrong. 
-- Reassess: Take a step back. Look at the problem from another perspective. Is there anything that can be abstracted to a more general approach?
-- Research: Google. Find other people's solutions/approaches and learn from them.
-Practice
-- SOLVE LOTS OF PROBLEMS
+   - Debug: Go step by step through your solution trying to find where you went wrong. 
+   - Reassess: Take a step back. Look at the problem from another perspective. Is there anything that can be 
+   abstracted to a more general approach?
+   - Research: Google. Find other people's solutions/approaches and learn from them.
+5. Practice
+   - SOLVE LOTS OF PROBLEMS
 
 ## Five Whys and Five Hows
 ### What It Is
