@@ -43,6 +43,7 @@
 ### Currying
 - Currying converts a function that takes multiple parameter into a function that takes a single parameter at a time
 
+## [This & Object Prototypes](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/this-object-prototypes/ch3.md)
 
 ## Video
 - [Javascript Context Tutorial](https://www.youtube.com/watch?v=fjJoX9F_F5g)
