@@ -28,9 +28,21 @@
    - `staticProperties` — A set of static properties that will be copied by assignment to the stamp.
 
 ## [EJS Functional Programming](https://eloquentjavascript.net/1st_edition/chapter6.html)
+- Using more abstract (or 'higher level') constructs results in more information and less noise
+- Functions that operate on other functions are called higher-order functions
+- Decompose algorithms into a combination of a few fundamental algorithms, which are invoked by name, and do not 
+  have to be typed out again and again
+- Shorter, clearer, and more pleasant code
+- `Reduce` combines an array into a single value by repeatedly using a function that combines an element of the array with a base value
+- `Map` goes over an array, applying a function to every element
+
 
 ## [Functional Programming In JavaScript](https://www.freecodecamp.org/news/functional-programming-in-js-with-practical-examples-part-1-87c2b0dbc276/)
 - Write lots of small reusable functions and simply call them one after the other to get the result
+
+### Currying
+- Currying converts a function that takes multiple parameter into a function that takes a single parameter at a time
+
 
 ## Video
 - [Javascript Context Tutorial](https://www.youtube.com/watch?v=fjJoX9F_F5g)
