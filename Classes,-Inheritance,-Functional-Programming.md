@@ -44,6 +44,21 @@
 - Currying converts a function that takes multiple parameter into a function that takes a single parameter at a time
 
 ## [This & Object Prototypes](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/this-object-prototypes/ch3.md)
+- Objects come in two forms: the declarative (literal) form, and the constructed form
+  - Literal syntax:
+    `var myObj = {
+	key: value
+	// ...
+      };`
+   - Constructed form:
+     `var myObj = new Object();
+      myObj.key = value;`
+
+- You can add one or more key/value pairs to the literal declaration
+- Constructed-form objects, you must add the properties one-by-one
+- Objects are collections of key/value pairs
+   - Values can be accessed as properties, `.propName` or `["propName"]` syntax
+
 
 ## Video
 - [Javascript Context Tutorial](https://www.youtube.com/watch?v=fjJoX9F_F5g)
