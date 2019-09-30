@@ -86,7 +86,12 @@
      TypeError in strict mode
    - Otherwise, set the value to the existing property as normal
 
-# Video
+## Additional Resources
+- [MDN New Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/new)
+- [MDN Inheritance and The Prototype Chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain)
+- [MDN This](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this)
+
+## Video
 - [Javascript Context Tutorial](https://www.youtube.com/watch?v=fjJoX9F_F5g)
 
 ## Bookmark
