@@ -58,9 +58,35 @@
 - Constructed-form objects, you must add the properties one-by-one
 - Objects are collections of key/value pairs
    - Values can be accessed as properties, `.propName` or `["propName"]` syntax
+- Iteration
+   - `for..in` loop iterates over the list of enumerable properties on an object 
+   - `forEach(..)` will iterate over all values in the array, and ignores any callback return values
+   - `every(..)` keeps going until the end or the callback returns a false (or "falsy") value
+   - `some(..)` keeps going until the end or the callback returns a true (or "truthy") value
+   - `for..of` iterates over the values of an iterable object
+- Duplicating Objects
+   - `Object.assign(..)` takes a target object as its first parameter, and one or more source objects as its 
+     subsequent parameters. 
+     - It iterates over all the enumerable, owned keys (immediately present) on the source object(s) 
+       and copies them (via = assignment only) to target.
+- Property Descriptors
+   - Writable: ability for you to change the value of a property
+   - Enumerable: controls if a property will show up in certain object-property enumerations
+   - Configurable: while a property is currently configurable, we can modify its descriptor definition
+- Immutability
+  - By combining `writable:false` and `configurable:false`, you can essentially create a constant (cannot be 
+   changed, redefined or deleted) as an object property
+- The default built-in `[[Get]]` operation for an object first inspects the object for a property of the requested 
+  name, and if it finds it, it will return the value accordingly
+   - if it cannot through any means come up with a value for the requested property, it instead returns the value 
+     `undefined`
+- If the property is present, the `[[Put]]` algorithm will roughly check:
+   - Is the property an accessor descriptor? If so, call the setter, if any
+   - Is the property a data descriptor with writable of false? If so, silently fail in non-strict mode, or throw 
+     TypeError in strict mode
+   - Otherwise, set the value to the existing property as normal
 
-
-## Video
+# Video
 - [Javascript Context Tutorial](https://www.youtube.com/watch?v=fjJoX9F_F5g)
 
 ## Bookmark
