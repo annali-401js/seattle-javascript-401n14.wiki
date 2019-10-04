@@ -63,6 +63,12 @@
 ## [Eloquent JavaScript - Async](https://eloquentjavascript.net/11_async.html)
 
 ## [You Don’t Know JS - Async](https://github.com/getify/You-Dont-Know-JS/blob/1st-ed/async%20%26%20performance/ch1.md)
+- the JS engine has had no innate sense of time, but has instead been an on-demand execution environment for any arbitrary snippet of JS
+   - The surrounding environment that has always scheduled "events" (JS code executions)
+      - Event loop
+- Async is about the gap between now and later
+- Parallel is about things being able to occur simultaneously
+
 
 ## [You Don’t Know JS - Callbacks](https://github.com/getify/You-Dont-Know-JS/blob/1st-ed/async%20%26%20performance/ch2.md)
 
