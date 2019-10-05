@@ -61,6 +61,15 @@
          });`
 
 ## [Eloquent JavaScript - Async](https://eloquentjavascript.net/11_async.html)
+- An asynchronous model allows multiple things to happen at the same time
+- One approach to asynchronous programming is to make functions that perform a slow action take an extra argument, a callback function
+   - The action is started, and when it finishes, the callback function is called with the result
+- A promise is an asynchronous action that may complete at some point and produce a value
+   - It is able to notify anyone who is interested when its value is available
+   - The easiest way to create a promise is by calling `Promise.resolve`
+   - To create a promise, you can use Promise as a constructor
+- Asynchronous programs are executed piece by piece
+
 
 ## [You Don’t Know JS - Async](https://github.com/getify/You-Dont-Know-JS/blob/1st-ed/async%20%26%20performance/ch1.md)
 - the JS engine has had no innate sense of time, but has instead been an on-demand execution environment for any arbitrary snippet of JS
