@@ -71,10 +71,16 @@
 
 
 ## [You Don’t Know JS - Callbacks](https://github.com/getify/You-Dont-Know-JS/blob/1st-ed/async%20%26%20performance/ch2.md)
+- Callbacks express asynchronous flow in a rather nonlinear, nonsequential way
+- Suffer from inversion of control in that they implicitly give control over to another party (often a third-party utility not in your control!) to invoke the continuation of your program
 
 ## [You Don’t Know JS - Promises](https://github.com/getify/You-Dont-Know-JS/blob/1st-ed/async%20%26%20performance/ch3.md)
+- They solve the inversion of control issues that happen with callbacks
+- It's a future value
+   - Important characteristic of future values: they can either indicate a success or failure
+- Once a Promise is resolved, it stays that way forever -- it becomes an immutable value at that point -- and can then be observed as many times as necessary
 
-## [MDN - async/await](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
+# [MDN - async/await](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
 - An asynchronous function is a function which operates asynchronously via the event loop, using an implicit Promise to return its result
 
         `async function name([param[, param[, ... param]]]) {
