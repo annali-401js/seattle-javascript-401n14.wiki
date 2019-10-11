@@ -34,6 +34,12 @@
 - A single node has two parts: 
    - Data, or the information that the node contains
    - A reference to the next node
+
           `A node only knows about what data it contains, and who its neighbor is`
 
 ## [What’s a Linked List, Anyway pt2](https://medium.com/basecs/whats-a-linked-list-anyway-part-2-131d96f71996)
+- An O(1) function takes constant time, which is to say that it doesn’t matter how many elements we have, or how huge our input is: it’ll always take the same amount of time and memory to run our algorithm
+- An O(n) function is linear, which means that as our input grows (from ten numbers, to ten thousand, to ten million), the space and time that we need to run that algorithm grows linearly
+- An O(n²) function, which clearly takes exponentially more time and memory the more elements that you have
+- A linked list is usually efficient when it comes to adding and removing most elements, but can be very slow to search and find a single element
+
