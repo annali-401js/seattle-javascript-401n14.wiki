@@ -1,6 +1,26 @@
 # Linked Lists
 
 ## [ Linked Lists](https://codefellows.github.io/seattle-javascript-401n14/curriculum/data-structures-and-algorithms/cc-05/resources/singly_linked_list.html)
+- A sequence of Nodes that are connected/linked to each other
+   - The most defining feature of a Linked List is that each Node references the next Node in the link
+- Two types of Linked List - Singly and Doubly
+   - Singly refers to the number of references the node has. A Singly linked list means that there is only one 
+      reference, and the reference points to the Next node in a linked list
+   - Doubly refers to there being two (double) references within the node. A Doubly linked list means that there 
+      is a reference to both the Next and Previous node
+- You are not able to use a foreach or for loop
+- The best way to approach a traversal is through the use of a while() loop
+   - This allows us to continually check that the Next node in the list is not null
+   - If we accidentally end up trying to traverse on a node that is null, a NullReferenceException gets thrown and 
+      our program will crash/end
+### Big O
+- The Big O of time for Includes would be O(n)
+   - This is because, at its worse case, the node we are looking for will be the very last node in the linked 
+      list
+   - n represents the number of nodes in the linked list
+- The Big O of space for Includes would be O(1)
+   - This is because there is no additional space being used than what is already given to us with the linked list 
+      input
 
 ## [What’s a Linked List, Anyway pt1](https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d)
 
