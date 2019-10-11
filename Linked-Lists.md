@@ -23,5 +23,17 @@
       input
 
 ## [What’s a Linked List, Anyway pt1](https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d)
+- Data structures, which are the different ways that we can organize our data
+   - Ex. Variables, arrays, hashes, and objects 
+- One characteristic of linked lists is that they are linear data structures, which means that there is a sequence and an order to how they are constructed and traversed
+- Linked lists don’t need to take up a single block of memory; instead, the memory that they use can be scattered throughout
+- Linked lists are dynamic data structures
+   - A dynamic data structure can shrink and grow in memory
+- The starting point of the list is a reference to the first node, which is referred to as the head
+-  The end of the list isn’t a node, but rather a node that points to null, or an empty value
+- A single node has two parts: 
+   - Data, or the information that the node contains
+   - A reference to the next node
+          `A node only knows about what data it contains, and who its neighbor is`
 
 ## [What’s a Linked List, Anyway pt2](https://medium.com/basecs/whats-a-linked-list-anyway-part-2-131d96f71996)
