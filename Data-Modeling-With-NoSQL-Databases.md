@@ -18,7 +18,7 @@
 - Index Table is a very straightforward technique that allows one to take advantage of indexes in stores that do not support indexes internally
 
 ## Video
-### SQL vs NoSQL](https://www.youtube.com/watch?v=ZS_kXvOeQ5Y)
+### [SQL vs NoSQL](https://www.youtube.com/watch?v=ZS_kXvOeQ5Y)
 
 ## Additional Resources
 ### [Mongoose API](https://mongoosejs.com/docs/api.html#Model)
