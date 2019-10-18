@@ -20,6 +20,21 @@
    - You must provide four arguments to identify it as an error-handling middleware function
 
 ## [Express Middleware](https://www.tutorialspoint.com/expressjs/expressjs_middleware.htm)
+- These functions are used to modify req and res objects for tasks like parsing request bodies, adding response headers, etc
+          `var express = require('express');
+          var app = express();
+
+          //Simple request time logger
+          app.use(function(req, res, next){
+          console.log("A new request received at " + Date.now());
+   
+            //This function call is very important. It tells that more processing is
+           //required for the current request and is in the next middleware
+           function/route handler.
+           next();
+          });
+
+          app.listen(3000);`
 
 ## Video
 - [Express Middleware Explained](https://www.youtube.com/watch?v=9HOem0amlyg)
