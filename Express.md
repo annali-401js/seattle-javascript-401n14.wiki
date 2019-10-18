@@ -50,8 +50,9 @@
              app.use(bodyParser.json())`
    - cookie-parser
       - It parses Cookie header and populate req.cookies with an object keyed by cookie names
-            `var cookieParser = require('cookie-parser');
-             app.use(cookieParser())`
+
+              `var cookieParser = require('cookie-parser');
+               app.use(cookieParser())`
   
 ## Video
 - [Express Middleware Explained](https://www.youtube.com/watch?v=9HOem0amlyg)
