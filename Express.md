@@ -28,7 +28,7 @@
           app.use(function(req, res, next){
           console.log("A new request received at " + Date.now());
    
-            //This function call is very important. It tells that more processing is
+           //This function call is very important. It tells that more processing is
            //required for the current request and is in the next middleware
            function/route handler.
            next();
@@ -36,6 +36,23 @@
 
           app.listen(3000);`
 
+- To restrict it to a specific route (and all its subroutes), provide that route as the first argument of app.use()
+- One of the most important things about middleware in Express is the order in which they are written/included in your file; the order in which they are executed, given that the route matches also needs to be considered
+- Third Party Middleware
+   - body-parser
+      - This is used to parse the body of requests which have payloads attached to them
+            `var bodyParser = require('body-parser');
+
+              //To parse URL encoded data
+             app.use(bodyParser.urlencoded({ extended: false }))
+
+             //To parse json data
+             app.use(bodyParser.json())`
+   - cookie-parser
+      - It parses Cookie header and populate req.cookies with an object keyed by cookie names
+            `var cookieParser = require('cookie-parser');
+             app.use(cookieParser())`
+  
 ## Video
 - [Express Middleware Explained](https://www.youtube.com/watch?v=9HOem0amlyg)
 
