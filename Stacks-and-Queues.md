@@ -10,8 +10,8 @@
    - Peek - When you
 - Peek you will view the Top node in the stack
       - If the stack is empty, and you don’t Peek, you will receive a NullReferenceException if you attempt to Pop
-- FILO concept: First In Last Out
-- LIFO concept: Last In First Out
+- When adding a node, you essentially want to Push it into the stack and then re-assign the Top to newly added node
+- Popping a node off a stack the action of removing a node from the top
 
 ### What is a Queue
 - Common terminology for a queue is
@@ -23,3 +23,6 @@
       - If the stack is empty, and you don’t Peek, you will receive a NullReferenceException
 - When you add an item to a queue, you use the Enqueue action
 - When you remove an item from a queue, you use the Dequeue action
+
+### FILO concept: First In Last Out
+### LIFO concept: Last In First Out
