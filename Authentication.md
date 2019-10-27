@@ -38,6 +38,19 @@
             algorithm specified in the header, and sign that
 
 ## [OWASP Auth Cheatsheet](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
+- Authentication is the process of verifying that an individual, entity or website is who it claims to be
+- Session Management is a process by which a server maintains the state of an entity interacting with it
+- Authentication General Guidelines
+   - Make sure your usernames/userids are case insensitive
+   - A key concern when using passwords for authentication is password strength
+      - A "strong" password policy makes it difficult or even improbable for one to guess the password through 
+        either manual or automated means
+   - Implement Secure Password Recovery Mechanism
+   - Application must respond with a generic error message regardless of whether:
+      - The user ID or password was incorrect
+      - The account does not exist
+      - The account is locked or disabled
+   - Multi-factor authentication (MFA)
 
 ## Resources
 - [Bcrypt Docs](https://www.npmjs.com/package/bcrypt)
