@@ -1,4 +1,4 @@
-# Trees
+# [Trees](https://codefellows.github.io/seattle-javascript-401n14/curriculum/data-structures-and-algorithms/cc-15/resources/Trees.html)
 
 - Node - a node is the individual item/data that make up the data structure
 - Root - The root is the first/top Node in a tree
