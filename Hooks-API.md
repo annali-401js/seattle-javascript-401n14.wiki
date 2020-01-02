@@ -1,6 +1,22 @@
 # Hooks API
 
 ## [Hooks API](https://reactjs.org/docs/hooks-overview.html)
+- Let you use state and other React features without writing a class
+- useState is a Hook, we call it inside a function component to add some local state to it
+   - useState returns a pair: the current state value and a function that lets you update it
+- The only argument to useState is the initial state
+- Declaring multiple state variables
+
+      `function ExampleWithManyStates() {
+       // Declare multiple state variables!
+       const [age, setAge] = useState(42);
+       const [fruit, setFruit] = useState('banana');
+       const [todos, setTodos] = useState([{ text: 'Learn Hooks' }]);
+       // ...
+       }`
+
+- Hooks are functions that let you “hook into” React state and lifecycle features from function components
+
 ## [Effects Hook](https://reactjs.org/docs/hooks-effect.html)
 
 ## Additional Resources
