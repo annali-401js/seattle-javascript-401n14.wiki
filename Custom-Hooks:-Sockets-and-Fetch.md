@@ -6,6 +6,7 @@
 - A custom Hook is a JavaScript function whose name starts with ”use” and that may call other Hooks
 
 ## [Custom Hooks - All you need to know](https://www.telerik.com/kendo-react-ui/react-hooks-guide/#toc-custom-react-hooks)
+- useEffect tells React that our component needs to do something after the component renders. It runs after the first render and after every update
 
 ## [10 Essential React Hooks](https://blog.bitsrc.io/10-react-custom-hooks-you-should-have-in-your-toolbox-aa27d3f5564d)
 - useArray hook >> provides various array manipulation methods
