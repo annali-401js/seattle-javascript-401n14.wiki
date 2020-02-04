@@ -12,5 +12,6 @@
         the usual review process & waiting period.
 
 ## [react native deployment checklist](https://medium.com/the-react-native-log/checklist-to-deploy-react-native-to-production-47157f8f85ed)
+- Throughly test your app! Uploading a new version of your app isn’t quite as fast as it is on the web so you really want to make sure your app isn’t going to crash 
 
 ## [react native device specific coding](https://facebook.github.io/react-native/docs/platform-specific-code)
